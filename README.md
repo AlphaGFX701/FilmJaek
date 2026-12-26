@@ -4,23 +4,23 @@
 
 <div align="center">
 
-**Filmแจก 1.1.1** รวมเกมแจกจาก 5 ร้าน · เตือนก่อนหมดเขตตามเวลาไทย · เพิ่มลง Google Calendar
+**Filmแจก 1.1.1** รวมเกมแจก 5 ร้าน · เตือนก่อนหมดเขต · เพิ่มลง Google Calendar
 
 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4"><img src="media/watch-demo.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.1.1 ความยาว 45 วินาที (MP4)"></a>
 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip"><img src="media/get-chrome.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Chrome และ Edge"></a>
 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip"><img src="media/get-firefox.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Firefox แบบติดตั้งชั่วคราว"></a>
 
-[วิธีติดตั้ง](#install)　·　[ดูหน้าจอจริง](#preview)　·　[ไฟล์ทั้งหมด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.1.1)　·　[แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
+[วิธีติดตั้ง](#install)　·　[ดูหน้าจอจริง](#preview)　·　[ไฟล์ทั้งหมด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.1.1)
 
 </div>
 
 <a id="install"></a>
-## ติดตั้งใน Chrome หรือ Edge บนคอมพิวเตอร์
+## ติดตั้งบน Chrome และ Edge
 
-1. **[ดาวน์โหลด Filmแจก 1.1.1 สำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)** แล้วแตกไฟล์ ZIP ไว้ในโฟลเดอร์ที่เก็บไว้ใช้ต่อได้
+1. **[โหลด ZIP สำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)** บนคอมพิวเตอร์ แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่เก็บไว้ใช้งานได้ตลอด
 2. **เปิดหน้าส่วนขยาย** โดยคัดลอก `chrome://extensions` ไปวางในแถบที่อยู่แล้วกด Enter ถ้าใช้ Edge ให้ใช้ `edge://extensions`
 3. เปิด **โหมดนักพัฒนา (Developer mode)** แล้วกด **Load unpacked** เลือกโฟลเดอร์ที่แตกไฟล์แล้วและมี `manifest.json` อยู่ข้างใน
-4. กดไอคอน 🧩 ข้างแถบที่อยู่ เลือก **Filmแจก** แล้วปักหมุดไว้เปิดดูเกมฟรีได้ทุกวัน
+4. กดไอคอนส่วนขยาย 🧩 ข้างแถบที่อยู่ เลือก **Filmแจก** แล้วปักหมุดไว้เปิดดูเกมฟรีได้ทุกวัน
 
 > [!TIP]
 > ใช้ปุ่ม **Chrome / Edge** ด้านบนเพื่อโหลดตัวติดตั้งโดยตรง ส่วน **Code → Download ZIP** ของ GitHub จะได้เฉพาะไฟล์ในรีโปเอกสารนี้
@@ -52,7 +52,7 @@ FilmJaek-1.1.1-chromium/
 </details>
 
 <a id="preview"></a>
-## เกมไหนแจกอยู่ เกมไหนใกล้หมดเวลา
+## เกมไหนใกล้หมดเวลา
 
 เปิด **กำลังแจก** เพื่อดูเกมที่ยังรับได้ หรือดู **เร็ว ๆ นี้** เพื่อวางแผนล่วงหน้า เลือกดูได้ตามร้านที่เปิดใช้ ทั้ง Steam, Epic Games Store, GOG, IndieGala และ Prime Gaming
 
@@ -101,7 +101,7 @@ FilmJaek-1.1.1-chromium/
 
 <div align="center">
 
-**[โหลด Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)　·　[โหลด Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip)　·　[ซอร์สโค้ด 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-source.zip)**
+[Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip) · [Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip) · [ซอร์ส 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-source.zip) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
 
 Rust + WebAssembly · TypeScript · [GPL-3.0-only](LICENSE)
 
