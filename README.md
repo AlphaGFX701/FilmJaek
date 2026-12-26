@@ -8,9 +8,9 @@
 
 **รวมเกมแจก 5 ร้าน · แจ้งเตือนเกมใหม่ · เตือนก่อนหมดเขต · เพิ่มลง Google Calendar**
 
-### [▶ ดูการตรวจเกมและแจ้งเตือน · 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4)
+### [▶ ดูการตรวจเกมและแจ้งเตือน · พากย์ไทย 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4)
 
-คำบรรยายไทย · ภาพจากรุ่น 1.2.2 พร้อมป้ายกำกับช่วงที่ใช้ข้อมูลทดสอบ
+คลิปฉบับที่ 2 · พากย์ด้วย Google AI Studio · วิธีอัปเดตอยู่ท้ายคลิป · [ดูฉบับเดิมแบบไม่มีเสียง](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-Captions-TH.mp4)
 
 <details>
 <summary>▶ ดูคลิปแนะนำพากย์ไทยฉบับเดิม · 1.1.1 · 32 วินาที</summary>
@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6
 
 </details>
 
-<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4"><img src="media/watch-demo-122.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.2.2 ความยาว 38 วินาที (MP4)"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4"><img src="media/watch-demo-122.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.2.2 พากย์ไทย ความยาว 38 วินาที (MP4)"></a>
 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip"><img src="media/get-chrome-122.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Chrome และ Edge"></a>
 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-firefox.zip"><img src="media/get-firefox.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Firefox แบบติดตั้งชั่วคราว"></a>
 
@@ -76,7 +76,7 @@ FilmJaek-1.2.2-chromium/
 
 [![หน้าจอ Filmแจก 1.2.2 ในวันทดสอบ กดเพื่อดูคลิปสาธิต](media/v1.2.2.png)](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4)
 
-[▶ ดูคลิปใช้งานจริง 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4) · ภาพและคลิปเป็นรายการในวันทดสอบ เกมที่เปิดรับจะเปลี่ยนตามร้านและภูมิภาค
+[▶ ดูคลิปใช้งานจริงพากย์ไทย 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4) · ภาพและคลิปเป็นรายการในวันทดสอบ เกมที่เปิดรับจะเปลี่ยนตามร้านและภูมิภาค
 
 ### เปิดแจ้งเตือนเกมใหม่
 

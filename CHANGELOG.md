@@ -2,7 +2,9 @@
 
 ## [1.2.2 · Live Radar](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.2) · 26 ธันวาคม 2569
 
-[ดูคลิป 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4) · [โหลดสำหรับ Chrome และ Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip) · [วิธีอัปเดต](https://github.com/AlphaGFX701/FilmJaek#install)
+[ดูคลิปพากย์ไทย 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4) · [โหลดสำหรับ Chrome และ Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip) · [วิธีอัปเดต](https://github.com/AlphaGFX701/FilmJaek#install)
+
+**คลิปฉบับที่ 2** เพิ่มเสียงพากย์ไทยและวิธีอัปเดตช่วงท้าย โดยยังใช้ตัวติดตั้ง 1.2.2 ชุดเดิม · [ฉบับเดิมแบบไม่มีเสียง](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-Captions-TH.mp4)
 
 ### แก้บั๊กใน 1.2.2
 
