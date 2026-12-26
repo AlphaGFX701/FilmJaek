@@ -1,5 +1,14 @@
 # บันทึกการอัปเดต Filmแจก
 
+## [1.2.4 · หน้ารับเกม](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) · 27 ธันวาคม 2569
+
+- **เพิ่มหน้ารับเกม** เปิดจากแถบสีขาวเหนือ Live Radar ดูจำนวนเกมพร้อมรับและรับแล้วได้ทันที
+- **แก้ปัญหาหาปุ่มไม่เจอเมื่อรับครบ** แถบยังอยู่แม้พร้อมรับ 0 เกม หรือเลือกซ่อนเกมที่รับแล้ว
+- **เปิดจากการ์ดได้ตรงเกม** กด **หน้ารับเกม** บนการ์ดที่รับแล้ว เกมนั้นจะขึ้นเป็นรายการแรก กด **ตรวจที่ร้าน** เพื่อเช็กสิทธิ์โดยไม่เริ่มรับซ้ำ
+- **กลับไปดูรายการต่อได้** กดลูกศรย้อนกลับเพื่อกลับไปยังรายการพร้อมตัวกรองเดิม
+
+**[⬇ โหลดสำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-chromium.zip)**　·　[Firefox แบบชั่วคราว](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-firefox.zip)　·　[ซอร์สโค้ด](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-source.zip)　·　[SHA-256](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-SHA256.txt)
+
 ## [1.2.3 · รับเกมจากการ์ด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.3) · 27 ธันวาคม 2569
 
 [ดูสาธิตพากย์ไทย](https://github.com/user-attachments/assets/b6245292-9d9c-4a54-abd7-380d66eff5f2) · [ดาวน์โหลด Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.3/FilmJaek-1.2.3-chromium.zip) · [วิธีอัปเดต](https://github.com/AlphaGFX701/FilmJaek#install)
