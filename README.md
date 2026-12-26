@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา — กดดูคลิปสาธิต 45 วินาที"></a>
+  <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Promo-TH.mp4"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา — กดดูคลิปโปรโมตพากย์ไทย 32 วินาที"></a>
 </p>
 
 <div align="center">
+
+### [▶ ดูคลิปโปรโมต Filmแจก 1.1.1 พากย์ไทย · 32 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Promo-TH.mp4)
 
 **Filmแจก 1.1.1** รวมเกมแจก 5 ร้าน · เตือนก่อนหมดเขต · เพิ่มลง Google Calendar
 
