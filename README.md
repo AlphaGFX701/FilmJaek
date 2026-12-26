@@ -1,29 +1,41 @@
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา — กดดูคลิปโปรโมตพากย์ไทย 32 วินาที"></a>
+  <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา · ดูคลิป Live Radar"></a>
 </p>
 
 <div align="center">
 
-### ▶ Filmแจก 1.1.1 พากย์ไทย · 32 วินาที
+## Filmแจก 1.2.2 · Live Radar
+
+**รวมเกมแจก 5 ร้าน · แจ้งเตือนเกมใหม่ · เตือนก่อนหมดเขต · เพิ่มลง Google Calendar**
+
+### [▶ ดูการตรวจเกมและแจ้งเตือน · 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4)
+
+คำบรรยายไทย · ภาพจากรุ่น 1.2.2 พร้อมป้ายกำกับช่วงที่ใช้ข้อมูลทดสอบ
+
+<details>
+<summary>▶ ดูคลิปแนะนำพากย์ไทยฉบับเดิม · 1.1.1 · 32 วินาที</summary>
 
 https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6
 
 [เปิดวิดีโอแยกหน้าต่าง](https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6) · [ดาวน์โหลด MP4](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Promo-TH.mp4)
 
-**Filmแจก 1.1.1** รวมเกมแจก 5 ร้าน · เตือนก่อนหมดเขต · เพิ่มลง Google Calendar
+</details>
 
-<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4"><img src="media/watch-demo.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.1.1 ความยาว 45 วินาที (MP4)"></a>
-<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip"><img src="media/get-chrome.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Chrome และ Edge"></a>
-<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip"><img src="media/get-firefox.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Firefox แบบติดตั้งชั่วคราว"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4"><img src="media/watch-demo-122.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.2.2 ความยาว 38 วินาที (MP4)"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip"><img src="media/get-chrome-122.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Chrome และ Edge"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-firefox.zip"><img src="media/get-firefox.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Firefox แบบติดตั้งชั่วคราว"></a>
 
-[วิธีติดตั้ง](#install)　·　[ดูหน้าจอจริง](#preview)　·　[ไฟล์ทั้งหมด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.1.1)
+[วิธีติดตั้ง](#install)　·　[ดูหน้าจอจริง](#preview)　·　[แพตช์โน้ต](CHANGELOG.md)　·　[ไฟล์ทั้งหมด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.2)
 
 </div>
+
+> [!TIP]
+> **อัปเดต 1.2.2** หากร้านขอให้รอ กดตรวจเองแล้วรายการล่าสุดจะยังอยู่ แม้ปิด Live Radar ไว้ ระบบจะตรวจร้านอื่นต่อและรอให้ครบเวลาที่ร้านกำหนดก่อนลองใหม่
 
 <a id="install"></a>
 ## ติดตั้งบน Chrome และ Edge
 
-1. **[โหลด ZIP สำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)** บนคอมพิวเตอร์ แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่เก็บไว้ใช้งานได้ตลอด
+1. **[โหลด ZIP สำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip)** บนคอมพิวเตอร์ แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่เก็บไว้ใช้งานได้ตลอด
 2. **เปิดหน้าส่วนขยาย** โดยคัดลอก `chrome://extensions` ไปวางในแถบที่อยู่แล้วกด Enter ถ้าใช้ Edge ให้ใช้ `edge://extensions`
 3. เปิด **โหมดนักพัฒนา (Developer mode)** แล้วกด **Load unpacked** เลือกโฟลเดอร์ที่แตกไฟล์แล้วและมี `manifest.json` อยู่ข้างใน
 4. กดไอคอนส่วนขยาย 🧩 ข้างแถบที่อยู่ เลือก **Filmแจก** แล้วปักหมุดไว้เปิดดูเกมฟรีได้ทุกวัน
@@ -34,9 +46,9 @@ https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6
 <details>
 <summary><b>Firefox · ติดตั้งชั่วคราว</b></summary>
 
-1. [โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip) แล้วเก็บไฟล์ไว้โดยไม่ต้องแตก
+1. [โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-firefox.zip) แล้วเก็บไฟล์ไว้โดยไม่ต้องแตก
 2. เปิด `about:debugging#/runtime/this-firefox` แล้วกด **Load Temporary Add-on**
-3. เลือกไฟล์ `FilmJaek-1.1.1-firefox.zip` เมื่อปิด Firefox แล้วเปิดใหม่ ต้องโหลดส่วนขยายอีกครั้ง
+3. เลือกไฟล์ `FilmJaek-1.2.2-firefox.zip` เมื่อปิด Firefox แล้วเปิดใหม่ ต้องโหลดส่วนขยายอีกครั้ง
 
 </details>
 
@@ -46,14 +58,14 @@ https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6
 **ถ้าติดตั้งไม่ได้** ให้เปิดโฟลเดอร์ที่แตก ZIP แล้วเข้าไปอีกชั้นจนเห็นไฟล์เหล่านี้อยู่ด้วยกัน จากนั้นกด **Load unpacked** และเลือกโฟลเดอร์นั้นทั้งโฟลเดอร์
 
 ```text
-FilmJaek-1.1.1-chromium/
+FilmJaek-1.2.2-chromium/
 ├── manifest.json
 ├── popup.html
 ├── background.js
 └── shelf.wasm
 ```
 
-**ถ้าใช้รุ่นเก่าอยู่** ให้แตก ZIP รุ่นใหม่ทับไฟล์ในโฟลเดอร์เดิมที่ใช้ติดตั้ง เปิดหน้าส่วนขยายแล้วกด **Reload** ที่ Filmแจก ตรวจว่าขึ้นรุ่น **1.1.1** และเก็บโฟลเดอร์นี้ไว้ตลอดที่ใช้งาน
+**ถ้าใช้รุ่นเก่าอยู่** ให้แตก ZIP รุ่นใหม่ทับไฟล์ในโฟลเดอร์เดิมที่ใช้ติดตั้ง เปิดหน้าส่วนขยายแล้วกด **Reload** ที่ Filmแจก ตรวจว่าขึ้นรุ่น **1.2.2** และเก็บโฟลเดอร์นี้ไว้ตลอดที่ใช้งาน
 
 </details>
 
@@ -62,11 +74,17 @@ FilmJaek-1.1.1-chromium/
 
 เปิด **กำลังแจก** เพื่อดูเกมที่ยังรับได้ หรือดู **เร็ว ๆ นี้** เพื่อวางแผนล่วงหน้า เลือกดูได้ตามร้านที่เปิดใช้ ทั้ง Steam, Epic Games Store, GOG, IndieGala และ Prime Gaming
 
-[![หน้าจอ Filmแจก 1.1.1 ในวันทดสอบ กดเพื่อดูคลิปสาธิต](media/v1.1.1.png)](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4)
+[![หน้าจอ Filmแจก 1.2.2 ในวันทดสอบ กดเพื่อดูคลิปสาธิต](media/v1.2.2.png)](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4)
 
-[▶ ดูคลิปใช้งานจริง 45 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4) · ภาพและคลิปเป็นรายการในวันทดสอบ เกมที่เปิดรับจะเปลี่ยนตามร้านและภูมิภาค
+[▶ ดูคลิปใช้งานจริง 38 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-Live-Radar-TH.mp4) · ภาพและคลิปเป็นรายการในวันทดสอบ เกมที่เปิดรับจะเปลี่ยนตามร้านและภูมิภาค
 
-### ลองตั้งเตือนเกมแรก
+### เปิดแจ้งเตือนเกมใหม่
+
+กด **กระดิ่ง** → เลือก **เมื่อพบเกมใหม่จากร้านที่เปิดไว้** → **บันทึกการแจ้งเตือน** แล้วอนุญาตในเบราว์เซอร์ กลับมากด **ทดสอบการแจ้งเตือน** เพื่อเช็กว่าเห็นข้อความบนเครื่อง
+
+เปิด **ดูรายการเท่านั้น** และ **Live Radar** ทิ้งไว้ขณะใช้เบราว์เซอร์ ระบบตรวจราวทุก 15 นาทีเมื่อร้านตอบตามปกติ เวลาจริงอาจช้าลงหากเครื่องพักหรือร้านขอให้รอ โหมดนี้ไม่กดรับเกมเข้าบัญชี
+
+### ตั้งเตือนเฉพาะเกมที่ติดตาม
 
 1. กด **ติดตาม** ที่เกมที่สนใจ แล้วเปิดรูปกระดิ่งมุมขวาบน
 2. เลือกเตือนตอนเริ่มแจก หรือก่อนหมดเขต **15 นาที, 1 ชั่วโมง, 6 ชั่วโมง หรือ 1 วัน**
@@ -99,7 +117,7 @@ FilmJaek-1.1.1-chromium/
 - อีเมล Legacy Games และรหัสที่รอแลกถูกซ่อนบนหน้าจอ แต่ผู้ที่เข้าถึงโปรไฟล์เดียวกันอาจเปิดดูได้ สำรองรหัสก่อนล้างใน **ตั้งค่าการรับเกม → ข้อมูลส่วนตัวในเครื่อง**
 - รุ่นนี้ตรวจโดเมนลิงก์เกมบนหน้าหลักและตัดพารามิเตอร์ออกจากลิงก์ที่แชร์หรือส่งเข้าปฏิทิน
 
-[นโยบายความเป็นส่วนตัว](PRIVACY.md) · [ตรวจค่า SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-SHA256.txt)
+[นโยบายความเป็นส่วนตัว](PRIVACY.md) · [ตรวจค่า SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-SHA256.txt)
 
 </details>
 
@@ -107,7 +125,7 @@ FilmJaek-1.1.1-chromium/
 
 <div align="center">
 
-[Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip) · [Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip) · [ซอร์ส 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-source.zip) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
+[Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-chromium.zip) · [Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-firefox.zip) · [ซอร์ส 1.2.2](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.2/FilmJaek-1.2.2-source.zip) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
 
 Rust + WebAssembly · TypeScript · [GPL-3.0-only](LICENSE)
 
