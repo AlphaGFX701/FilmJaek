@@ -1,68 +1,110 @@
-![Filmแจก เกมฟรีก่อนหมดเวลา](media/filmjaek.png)
+<p align="center">
+  <a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา — กดดูคลิปสาธิต 45 วินาที"></a>
+</p>
 
 <div align="center">
 
-**[▶ ดูคลิปสาธิต 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4)　 ·　[Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)　 ·　[Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip)**
+**Filmแจก 1.1.1** รวมเกมแจกจาก 5 ร้าน · เตือนก่อนหมดเขตตามเวลาไทย · เพิ่มลง Google Calendar
 
-[คู่มือติดตั้ง](#install) · [หน้ารุ่น 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.1.1) · [ความเป็นส่วนตัว](PRIVACY.md) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4"><img src="media/watch-demo.png" width="220" alt="ดูคลิปสาธิต Filmแจก 1.1.1 ความยาว 45 วินาที (MP4)"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip"><img src="media/get-chrome.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Chrome และ Edge"></a>
+<a href="https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip"><img src="media/get-firefox.png" width="220" alt="ดาวน์โหลด ZIP สำหรับ Firefox แบบติดตั้งชั่วคราว"></a>
+
+[วิธีติดตั้ง](#install)　·　[ดูหน้าจอจริง](#preview)　·　[ไฟล์ทั้งหมด](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.1.1)　·　[แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
 
 </div>
 
-## เกมฟรีวันนี้ ดูได้ในหน้าเดียว
+<a id="install"></a>
+## ติดตั้งใน Chrome หรือ Edge บนคอมพิวเตอร์
 
-**Filmแจก 1.1.1** รวมเกมจาก Steam, Epic Games Store, GOG, IndieGala และ Prime Gaming ให้ดูได้ว่าเกมไหนกำลังแจก เกมไหนใกล้หมดเขต และรอบถัดไปเริ่มเมื่อไร เลือกเปิดเฉพาะร้านที่ใช้ได้ บางเกมต้องมีสมาชิก Prime ที่รองรับในภูมิภาคของคุณ
+1. **[ดาวน์โหลด Filmแจก 1.1.1 สำหรับ Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)** แล้วแตกไฟล์ ZIP ไว้ในโฟลเดอร์ที่เก็บไว้ใช้ต่อได้
+2. **เปิดหน้าส่วนขยาย** โดยคัดลอก `chrome://extensions` ไปวางในแถบที่อยู่แล้วกด Enter ถ้าใช้ Edge ให้ใช้ `edge://extensions`
+3. เปิด **โหมดนักพัฒนา (Developer mode)** แล้วกด **Load unpacked** เลือกโฟลเดอร์ที่แตกไฟล์แล้วและมี `manifest.json` อยู่ข้างใน
+4. กดไอคอน 🧩 ข้างแถบที่อยู่ เลือก **Filmแจก** แล้วปักหมุดไว้เปิดดูเกมฟรีได้ทุกวัน
 
-![หน้าหลัก Filmแจก 1.1.1 แสดงเกมจาก Epic Games ในวันทดสอบ](media/v1.1.1.png)
-
-### ตั้งเตือนก่อนเกมหมดเขต
-
-| อยากทำอะไร | วิธีใช้ |
-| --- | --- |
-| ดูเกมที่ยังรับได้ | เลือก **กำลังแจก** แล้วค้นชื่อหรือกรองตามร้าน |
-| ดูเวลาเริ่มและสิ้นสุด | เปิด **ปฏิทิน** ดูเวลาไทยตามข้อมูลที่ร้านประกาศ |
-| เตือนเฉพาะเกมโปรด | กด **ติดตาม** แล้วกดรูปกระดิ่ง เลือกเตือนก่อนหมดเขต 15 นาที, 1 ชั่วโมง, 6 ชั่วโมง หรือ 1 วัน |
-| เพิ่มลง Google Calendar | กดรูปปฏิทินข้างเกม เลือกเวลา เปิดแบบร่าง แล้วกดบันทึกใน Google |
-| ใช้ปฏิทินอื่น | เปิด **ติดตาม** แล้วกด **ส่งออก .ics** |
-| จัดการการรับเกม | เปิด **ตั้งค่าการรับเกม** เลือกร้าน โหมด และรอบตรวจ |
-
-ต้องเปิดเบราว์เซอร์ไว้สำหรับการแจ้งเตือน กิจกรรมที่บันทึกในปฏิทินภายนอกจะไม่เปลี่ยนตามร้านโดยอัตโนมัติ
+> [!TIP]
+> ใช้ปุ่ม **Chrome / Edge** ด้านบนเพื่อโหลดตัวติดตั้งโดยตรง ส่วน **Code → Download ZIP** ของ GitHub จะได้เฉพาะไฟล์ในรีโปเอกสารนี้
 
 <details>
-<summary>ดูตัวอย่างแบบร่าง Google Calendar</summary>
+<summary><b>Firefox · ติดตั้งชั่วคราว</b></summary>
 
-![เลือกเวลาใน Filmแจก ก่อนเปิด Google Calendar](media/calendar-1.1.1.png)
+1. [โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip) แล้วเก็บไฟล์ไว้โดยไม่ต้องแตก
+2. เปิด `about:debugging#/runtime/this-firefox` แล้วกด **Load Temporary Add-on**
+3. เลือกไฟล์ `FilmJaek-1.1.1-firefox.zip` เมื่อปิด Firefox แล้วเปิดใหม่ ต้องโหลดส่วนขยายอีกครั้ง
 
 </details>
 
-### ความเป็นส่วนตัวใน 1.1.1
+<details>
+<summary><b>Chrome หา manifest.json ไม่เจอ หรืออยากอัปเดตจากรุ่นเก่า</b></summary>
 
-- ปุ่มรายงานเปิดฟอร์ม GitHub ของ Filmแจก โดยไม่แนบกิจกรรมหรือคัดลอกข้อมูลวินิจฉัย
-- ซ่อนรหัสที่รอแลกและอีเมล Legacy Games บนหน้าจอ กดคัดลอกรหัสได้เอง ล้างข้อมูลนี้ได้ใน **ตั้งค่าการรับเกม → ข้อมูลส่วนตัวในเครื่อง** ควรสำรองรหัสก่อนลบ
-- ตรวจโดเมนลิงก์เกมบนหน้าหลัก ตัดส่วนคำค้นและส่วนหลังเครื่องหมาย # จากลิงก์ที่แชร์หรือส่งเข้าปฏิทิน
-- อัปเดตเครื่องมือบิลด์และไลบรารีเวลาใน Rust พร้อมตรวจข้อมูลส่วนตัวใน ZIP ก่อนแจก
+**ถ้าติดตั้งไม่ได้** ให้เปิดโฟลเดอร์ที่แตก ZIP แล้วเข้าไปอีกชั้นจนเห็นไฟล์เหล่านี้อยู่ด้วยกัน จากนั้นกด **Load unpacked** และเลือกโฟลเดอร์นั้นทั้งโฟลเดอร์
 
-<a id="install"></a>
-## วิธีติดตั้ง 1.1.1
+```text
+FilmJaek-1.1.1-chromium/
+├── manifest.json
+├── popup.html
+├── background.js
+└── shelf.wasm
+```
 
-### Chrome และ Edge
+**ถ้าใช้รุ่นเก่าอยู่** ให้แตก ZIP รุ่นใหม่ทับไฟล์ในโฟลเดอร์เดิมที่ใช้ติดตั้ง เปิดหน้าส่วนขยายแล้วกด **Reload** ที่ Filmแจก ตรวจว่าขึ้นรุ่น **1.1.1** และเก็บโฟลเดอร์นี้ไว้ตลอดที่ใช้งาน
 
-1. [โหลด ZIP สำหรับ Chrome หรือ Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip) แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่ไม่ย้ายหรือลบภายหลัง
-2. เปิด `chrome://extensions` หรือ `edge://extensions` แล้วเปิด **โหมดนักพัฒนา**
-3. กด **Load unpacked** แล้วเลือกโฟลเดอร์ที่มี `manifest.json` จากนั้นเปิดไอคอน **Filmแจก**
+</details>
 
-### Firefox
+<a id="preview"></a>
+## เกมไหนแจกอยู่ เกมไหนใกล้หมดเวลา
 
-[โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip) เปิด `about:debugging#/runtime/this-firefox` กด **Load Temporary Add-on** แล้วเลือกไฟล์ ZIP การติดตั้งชั่วคราวจะสิ้นสุดเมื่อปิด Firefox
+เปิด **กำลังแจก** เพื่อดูเกมที่ยังรับได้ หรือดู **เร็ว ๆ นี้** เพื่อวางแผนล่วงหน้า เลือกดูได้ตามร้านที่เปิดใช้ ทั้ง Steam, Epic Games Store, GOG, IndieGala และ Prime Gaming
 
-> [!IMPORTANT]
-> รุ่นนี้เริ่มในโหมด **ดูรายการเท่านั้น** การรับอัตโนมัติต้องเปิดเองและใช้บัญชีที่ล็อกอินในเว็บร้านค้า ร้านอาจขอให้ยืนยันตัวตนหรือ CAPTCHA การทดสอบรุ่นนี้ยังไม่ได้ยืนยันว่ารับเกมเข้าคลังสำเร็จ
->
-> อัปเดตจาก ZIP รุ่นก่อนโดยแตกไฟล์ใหม่แทนไฟล์ส่วนขยายในโฟลเดอร์เดิม แล้วกด **Reload** ที่หน้าจัดการส่วนขยาย ตรวจว่าแสดงเวอร์ชัน 1.1.1
+[![หน้าจอ Filmแจก 1.1.1 ในวันทดสอบ กดเพื่อดูคลิปสาธิต](media/v1.1.1.png)](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4)
 
-[ตรวจ SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-SHA256.txt)
+[▶ ดูคลิปใช้งานจริง 45 วินาที](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-Chrome.mp4) · ภาพและคลิปเป็นรายการในวันทดสอบ เกมที่เปิดรับจะเปลี่ยนตามร้านและภูมิภาค
 
-## สำหรับนักพัฒนา
+### ลองตั้งเตือนเกมแรก
 
-หน้าหลักใช้ Rust และ WebAssembly ส่วน TypeScript เชื่อมต่อ API ของเบราว์เซอร์ ดาวน์โหลดแพ็กเกจ **FilmJaek-1.1.1-source.zip** ใน Assets เพื่อดูโค้ดและวิธีบิลด์ครบชุด ไฟล์ Source code ที่ GitHub สร้างเองมีเฉพาะเนื้อหาในรีโปนี้
+1. กด **ติดตาม** ที่เกมที่สนใจ แล้วเปิดรูปกระดิ่งมุมขวาบน
+2. เลือกเตือนตอนเริ่มแจก หรือก่อนหมดเขต **15 นาที, 1 ชั่วโมง, 6 ชั่วโมง หรือ 1 วัน**
+3. บันทึกและอนุญาตการแจ้งเตือน เปิดเบราว์เซอร์ไว้เพื่อให้ระบบตรวจตามรอบ
 
-[ซอร์สที่ตรงกับรุ่น 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-source.zip) · [GPL-3.0-only](https://github.com/AlphaGFX701/FilmJaek/blob/main/LICENSE) · พัฒนาต่อจาก [Free Game Claimer v4.3.3](https://github.com/spin311/epic-free-games-claim/tree/v4.3.3) โดย spin311 และผู้ร่วมพัฒนา
+<details>
+<summary><b>เพิ่มลง Google Calendar หรือส่งออกไฟล์ .ics</b></summary>
+
+กดรูปปฏิทินข้างเกม เลือกเวลาที่ต้องการ แล้วกด **เปิด Google Calendar** ตรวจรายละเอียดและกด **บันทึก** ใน Google อีกครั้ง
+
+![เลือกเวลาเปิดแบบร่างใน Google Calendar](media/calendar-1.1.1.png)
+
+หากใช้แอปปฏิทินอื่น ให้เปิด **ติดตาม → ส่งออก .ics** เพื่อนำกำหนดการที่ยังมาไม่ถึงไปใช้ กิจกรรมที่บันทึกไว้จะไม่เปลี่ยนตามร้านโดยอัตโนมัติ
+
+</details>
+
+<details>
+<summary><b>อยากให้ช่วยรับเกมอัตโนมัติ ทำอย่างไร</b></summary>
+
+เริ่มต้นในโหมด **ดูรายการเท่านั้น** หากต้องการให้ส่วนขยายช่วยรับเกม ให้เข้าสู่ระบบที่เว็บร้านค้า เปิด **ตั้งค่าการรับเกม** เลือกร้านและรอบตรวจ เปิด **ตรวจตามรอบอัตโนมัติ** แล้วปิด **ดูรายการเท่านั้น**
+
+ร้านอาจขอให้ยืนยันตัวตนหรือ CAPTCHA และบางเกมต้องมีสมาชิก Prime ที่รองรับ ควรตรวจผลในคลังของร้าน การทดสอบรุ่นนี้ครอบคลุมการดูรายการและการตั้งเตือน ยังไม่ได้ยืนยันการรับเกมเข้าคลังจริง
+
+</details>
+
+<details>
+<summary><b>ความเป็นส่วนตัวและการตรวจสอบไฟล์</b></summary>
+
+- ปุ่มรายงานเปิดฟอร์มของ Filmแจก โดยไม่แนบกิจกรรมหรือคัดลอกข้อมูลวินิจฉัย โปรดอย่าโพสต์รหัสเกมหรือข้อมูลบัญชีในพื้นที่สาธารณะ
+- อีเมล Legacy Games และรหัสที่รอแลกถูกซ่อนบนหน้าจอ แต่ผู้ที่เข้าถึงโปรไฟล์เดียวกันอาจเปิดดูได้ สำรองรหัสก่อนล้างใน **ตั้งค่าการรับเกม → ข้อมูลส่วนตัวในเครื่อง**
+- รุ่นนี้ตรวจโดเมนลิงก์เกมบนหน้าหลักและตัดพารามิเตอร์ออกจากลิงก์ที่แชร์หรือส่งเข้าปฏิทิน
+
+[นโยบายความเป็นส่วนตัว](PRIVACY.md) · [ตรวจค่า SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-SHA256.txt)
+
+</details>
+
+---
+
+<div align="center">
+
+**[โหลด Chrome / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-chromium.zip)　·　[โหลด Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-firefox.zip)　·　[ซอร์สโค้ด 1.1.1](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.1.1/FilmJaek-1.1.1-source.zip)**
+
+Rust + WebAssembly · TypeScript · [GPL-3.0-only](LICENSE)
+
+พัฒนาต่อจาก [Free Game Claimer v4.3.3](https://github.com/spin311/epic-free-games-claim/tree/v4.3.3) โดย spin311 และผู้ร่วมพัฒนา
+
+</div>
