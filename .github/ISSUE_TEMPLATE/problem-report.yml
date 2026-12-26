@@ -1,0 +1,17 @@
+name: แจ้งปัญหา Filmแจก
+description: อธิบายสิ่งที่พบโดยไม่ใส่ข้อมูลบัญชี
+body:
+  - type: markdown
+    attributes:
+      value: "รายงานนี้เป็นสาธารณะ อย่าใส่อีเมล รหัสผ่าน รหัสเกม คุกกี้ หรือภาพที่เห็นข้อมูลส่วนตัว"
+  - type: textarea
+    id: problem
+    attributes:
+      label: เกิดอะไรขึ้น
+      description: ระบุขั้นตอนที่ทำ ผลที่คาดไว้ และสิ่งที่เกิดขึ้นจริง
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: รุ่นของ Filmแจก และเบราว์เซอร์ (ไม่บังคับ)
