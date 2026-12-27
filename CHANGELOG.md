@@ -1,5 +1,14 @@
 # บันทึกการอัปเดต Filmแจก
 
+## [1.2.5 · เพิ่ม Brave และแก้การกดรับเกมซ้ำ](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5) · 27 ธันวาคม 2569
+
+- **Brave บนคอมพิวเตอร์** ใช้ ZIP เดียวกับ Chrome และ Edge เปิด `brave://extensions` เพื่อติดตั้ง
+- **แก้การเปิดแท็บซ้ำ** กดรับเกมเดิมบน Epic หรือ Steam อีกครั้งจะกลับไปที่แท็บเกมที่เปิดอยู่
+- **แก้การยืนยันซ้ำบน Epic** เมื่อ CAPTCHA หายไปก่อนใบยืนยันมาถึง ระบบจะรอผลจากร้าน
+- **พักคิว Epic 30 นาที** เมื่อ Filmแจก ตรวจพบ CAPTCHA ระหว่างรับเกม ระบบจะแสดงเวลาสิ้นสุดตามเวลาไทย กด **เปิดเกมเอง** เพื่อยืนยันที่ร้านได้ ระหว่างนี้ยังตรวจเกมใหม่ตามรอบ
+
+**[⬇ ดาวน์โหลดสำหรับ Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-chromium.zip)**　·　[ซอร์สโค้ด GPL](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-source.zip)　·　[SHA-256](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-SHA256.txt)
+
 ## [1.2.4 · หน้ารับเกม](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.4) · 27 ธันวาคม 2569
 
 - **เพิ่มหน้ารับเกม** เปิดจากแถบสีขาวเหนือ Live Radar ดูจำนวนเกมพร้อมรับและรับแล้วได้ทันที
