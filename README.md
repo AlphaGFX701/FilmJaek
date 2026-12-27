@@ -1,6 +1,8 @@
-<p align="center">
-  <a href="#preview"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา"></a>
-</p>
+<a id="preview"></a>
+
+![Filmแจก 1.2.5 บน Brave แสดงเวลาพักคิว Epic และปุ่มเปิดเกมเอง](media/FilmJaek-1.2.5.png)
+
+*ภาพจาก Brave ในโปรไฟล์ทดสอบ ใช้เกมและหน้าร้านจำลอง*
 
 <div align="center">
 
@@ -11,12 +13,6 @@
 [วิธีติดตั้งและอัปเดต](#install)　·　[แพตช์โน้ต](CHANGELOG.md)　·　[Release 1.2.5](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5)
 
 </div>
-
-<a id="preview"></a>
-
-![Filmแจก 1.2.5 บน Brave แสดงเวลาพักคิว Epic และปุ่มเปิดเกมเอง](media/FilmJaek-1.2.5.png)
-
-*ภาพจาก Brave ในโปรไฟล์ทดสอบ ใช้เกมและหน้าร้านจำลอง*
 
 ## มีอะไรใหม่ใน 1.2.5
 
@@ -173,3 +169,7 @@ Rust + WebAssembly · TypeScript · [GPL-3.0-only](LICENSE)
 พัฒนาต่อจาก [Free Game Claimer v4.3.3](https://github.com/spin311/epic-free-games-claim/tree/v4.3.3) โดย spin311 และผู้ร่วมพัฒนา
 
 </div>
+
+<p align="center">
+  <a href="#preview"><img src="media/filmjaek.png" width="100%" alt="Filmแจก · รู้ทันเกมฟรี ก่อนหมดเวลา"></a>
+</p>
