@@ -1,27 +1,26 @@
 <a id="preview"></a>
 
-![Filmแจก 1.2.5 บน Brave แสดงเวลาพักคิว Epic และปุ่มเปิดเกมเอง](media/FilmJaek-1.2.5.png)
+![Filmแจก 1.2.6 แสดงเกมที่รับแล้วและเกมที่ยังรับได้](media/FilmJaek-1.2.6.png)
 
-*ภาพจาก Brave ในโปรไฟล์ทดสอบ ใช้เกมและหน้าร้านจำลอง*
+*ภาพจาก Chromium ในโปรไฟล์ทดสอบ ใช้เกมและหน้าร้านจำลอง*
 
 <div align="center">
 
-## Filmแจก 1.2.5 · เพิ่ม Brave และแก้การกดรับเกมซ้ำ
+## Filmแจก 1.2.6 · แก้แจ้งเตือนซ้ำหลังรับเกม
 
-**[⬇ ดาวน์โหลดสำหรับ Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-chromium.zip)**　·　[ซอร์สโค้ด GPL](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-source.zip)　·　[SHA-256](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-SHA256.txt)
+**[⬇ ดาวน์โหลดสำหรับ Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-chromium.zip)**　·　[ซอร์สโค้ด GPL](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-source.zip)　·　[SHA-256](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-SHA256.txt)
 
-[วิธีติดตั้งและอัปเดต](#install)　·　[แพตช์โน้ต](CHANGELOG.md)　·　[Release 1.2.5](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.5)
+[วิธีติดตั้งและอัปเดต](#install)　·　[แพตช์โน้ต](CHANGELOG.md)　·　[Release 1.2.6](https://github.com/AlphaGFX701/FilmJaek/releases/tag/v1.2.6)
 
 </div>
 
-## มีอะไรใหม่ใน 1.2.5
+## มีอะไรใหม่ใน 1.2.6
 
-- **Brave บนคอมพิวเตอร์** ใช้ ZIP เดียวกับ Chrome และ Edge เปิด `brave://extensions` เพื่อติดตั้ง
-- **แก้การเปิดแท็บซ้ำ** กดรับเกมเดิมบน Epic หรือ Steam อีกครั้งจะกลับไปที่แท็บเกมที่เปิดอยู่
-- **แก้การยืนยันซ้ำบน Epic** เมื่อ CAPTCHA หายไปก่อนใบยืนยันมาถึง ระบบจะรอผลจากร้าน
-- **พักคิว Epic 30 นาที** เมื่อ Filmแจก ตรวจพบ CAPTCHA ระหว่างรับเกม ระบบจะแสดงเวลาสิ้นสุดตามเวลาไทย กด **เปิดเกมเอง** เพื่อยืนยันที่ร้านได้ ระหว่างนี้ยังตรวจเกมใหม่ตามรอบ
+- **รับแล้วก็หยุดเตือน** เมื่อร้านยืนยันว่าเกมอยู่ในคลัง Filmแจก จะไม่นับเกมนั้นในยอดที่ต้องรับ และกรองออกจากการแจ้งเกมใหม่
+- **รอตรวจสอบ** เมื่อส่งคำขอแล้วแต่ยังไม่มีผลยืนยัน ระบบพักการเตือนเกมนั้นไว้ เกมอื่นยังแจ้งตามการตั้งค่าเดิม
+- **เปลี่ยนภาษาแล้วไม่เตือนซ้ำ** จับคู่หน้าเกม Epic ด้วยรหัสสินค้าในรอบแจกเดียวกัน
 
-เปิด **กำลังแจก → หน้ารับเกม** เหนือ Live Radar เพื่อดูเกมที่พร้อมรับและรับแล้ว
+ถ้ารับเองที่ร้าน ให้เปิดหน้าสินค้าเดิมขณะเข้าสู่ระบบ รอให้ร้านแสดงว่าเกมอยู่ในคลัง แล้วกลับมาดูที่ **กำลังแจก → หน้ารับเกม**
 
 ## กดรับเกมอย่างไร
 
@@ -40,11 +39,11 @@
 <a id="install"></a>
 ## ติดตั้งบน Chrome, Brave และ Edge
 
-**อัปเดตจากรุ่นเก่า** ปิดหน้า Filmแจก ที่เปิดค้างไว้ แตก ZIP ใหม่ทับไฟล์ในโฟลเดอร์เดิม แล้วกด **Reload ↻** ที่ Filmแจก ในหน้าส่วนขยาย ตรวจให้เป็น **1.2.5** โดยไม่ต้องถอนการติดตั้ง
+**อัปเดตจากรุ่นเก่า** ปิดหน้า Filmแจก ที่เปิดค้างไว้ แตก ZIP ใหม่ทับไฟล์ในโฟลเดอร์เดิม แล้วกด **Reload ↻** ที่ Filmแจก ในหน้าส่วนขยาย ตรวจให้เป็น **1.2.6** โดยไม่ต้องถอนการติดตั้ง
 
 ### ติดตั้งครั้งแรก
 
-1. **[โหลด ZIP สำหรับ Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-chromium.zip)** บนคอมพิวเตอร์ แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่เก็บไว้ใช้งานได้ตลอด
+1. **[โหลด ZIP สำหรับ Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-chromium.zip)** บนคอมพิวเตอร์ แล้วแตกไฟล์ไว้ในโฟลเดอร์ที่เก็บไว้ใช้งานได้ตลอด
 2. **เปิดหน้าส่วนขยาย** โดยคัดลอก `chrome://extensions` ไปวางในแถบที่อยู่แล้วกด Enter ถ้าใช้ Brave ให้ใช้ `brave://extensions` หรือถ้าใช้ Edge ให้ใช้ `edge://extensions`
 3. เปิด **โหมดนักพัฒนา (Developer mode)** แล้วกด **Load unpacked** เลือกโฟลเดอร์ที่แตกไฟล์แล้วและมี `manifest.json` อยู่ข้างใน
 4. กดไอคอนส่วนขยาย 🧩 ข้างแถบที่อยู่ เลือก **Filmแจก** แล้วปักหมุดไว้เปิดดูเกมฟรีได้ทุกวัน
@@ -53,11 +52,11 @@
 > ใช้ปุ่ม **Chrome / Brave / Edge** ด้านบนเพื่อโหลดตัวติดตั้งโดยตรง ส่วน **Code → Download ZIP** ของ GitHub จะได้เฉพาะไฟล์ในรีโปเอกสารนี้
 
 <details>
-<summary><b>Firefox · รุ่นก่อนหน้า 1.2.4 แบบชั่วคราว</b></summary>
+<summary><b>Firefox · 1.2.6 แบบชั่วคราว</b></summary>
 
-1. [โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-firefox.zip) แล้วเก็บไฟล์ไว้โดยไม่ต้องแตก
+1. [โหลด ZIP สำหรับ Firefox](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-firefox.zip) แล้วเก็บไฟล์ไว้โดยไม่ต้องแตก
 2. เปิด `about:debugging#/runtime/this-firefox` แล้วกด **Load Temporary Add-on**
-3. เลือกไฟล์ `FilmJaek-1.2.4-firefox.zip` เมื่อปิด Firefox แล้วเปิดใหม่ ต้องโหลดส่วนขยายอีกครั้ง
+3. เลือกไฟล์ `FilmJaek-1.2.6-firefox.zip` เมื่อปิด Firefox แล้วเปิดใหม่ ต้องโหลดส่วนขยายอีกครั้ง
 
 </details>
 
@@ -67,7 +66,7 @@
 **ถ้าติดตั้งไม่ได้** ให้เปิดโฟลเดอร์ที่แตก ZIP แล้วเข้าไปอีกชั้นจนเห็นไฟล์เหล่านี้อยู่ด้วยกัน จากนั้นกด **Load unpacked** และเลือกโฟลเดอร์นั้นทั้งโฟลเดอร์
 
 ```text
-FilmJaek-1.2.5-chromium/
+FilmJaek-1.2.6-chromium/
 ├── manifest.json
 ├── popup.html
 ├── background.js
@@ -117,7 +116,7 @@ FilmJaek-1.2.5-chromium/
 - อีเมล Legacy Games และรหัสที่รอแลกถูกซ่อนบนหน้าจอ แต่ผู้ที่เข้าถึงโปรไฟล์เดียวกันอาจเปิดดูได้ สำรองรหัสก่อนล้างใน **ตั้งค่าการรับเกม → ข้อมูลส่วนตัวในเครื่อง**
 - รุ่นนี้ตรวจโดเมนลิงก์เกมบนหน้าหลักและตัดพารามิเตอร์ออกจากลิงก์ที่แชร์หรือส่งเข้าปฏิทิน
 
-[นโยบายความเป็นส่วนตัว](PRIVACY.md) · [ตรวจค่า SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-SHA256.txt)
+[นโยบายความเป็นส่วนตัว](PRIVACY.md) · [ตรวจค่า SHA-256 ของไฟล์](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-SHA256.txt)
 
 </details>
 
@@ -162,7 +161,7 @@ https://github.com/user-attachments/assets/3bf22702-91af-4e0b-a4d3-217eb6a86fa6
 
 <div align="center">
 
-[Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-chromium.zip) · [Firefox 1.2.4](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.4/FilmJaek-1.2.4-firefox.zip) · [ซอร์ส 1.2.5](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.5/FilmJaek-1.2.5-source.zip) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
+[Chrome / Brave / Edge](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-chromium.zip) · [Firefox 1.2.6](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-firefox.zip) · [ซอร์ส 1.2.6](https://github.com/AlphaGFX701/FilmJaek/releases/download/v1.2.6/FilmJaek-1.2.6-source.zip) · [แจ้งปัญหา](https://github.com/AlphaGFX701/FilmJaek/issues)
 
 Rust + WebAssembly · TypeScript · [GPL-3.0-only](LICENSE)
 
